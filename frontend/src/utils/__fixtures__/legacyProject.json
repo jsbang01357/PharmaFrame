@@ -1,0 +1,57 @@
+{
+  "version": "2.0",
+  "timestamp": "2026-12-22T00:00:00",
+  "profile": {
+    "name": "홍길동",
+    "patient_id": "12345",
+    "weight": 70.0,
+    "height": 172.0,
+    "age": 46,
+    "ast": 31.0,
+    "alt": 28.0,
+    "egfr": 88.0,
+    "body_fat": 27.5
+  },
+  "schedule": [
+    {
+      "id": "ab12cd34",
+      "drug_id": "levothyroxine",
+      "name": "Levothyroxine",
+      "type": "PO",
+      "dose": 100.0,
+      "interval": 1.0
+    }
+  ],
+  "schedule_b": [],
+  "compare_mode": false,
+  "calibration_factors": {
+    "Injection": 1.0,
+    "Oral": 1.0,
+    "Transdermal": 1.0,
+    "Sublingual": 1.0
+  },
+  "lab_history": {},
+  "session_state": {
+    "user_profile": {
+      "name": "홍길동",
+      "patient_id": "12345",
+      "weight": 70.0,
+      "height": 172.0,
+      "age": 46,
+      "ast": 31.0,
+      "alt": 28.0,
+      "egfr": 88.0,
+      "body_fat": 27.5
+    },
+    "drug_schedule": [
+      {
+        "id": "ab12cd34",
+        "drug_id": "levothyroxine",
+        "name": "Levothyroxine",
+        "type": "PO",
+        "dose": 100.0,
+        "interval": 1.0
+      }
+    ]
+  }
+}

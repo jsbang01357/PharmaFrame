@@ -10,8 +10,6 @@ ENV/
 .pytest_cache/
 .DS_Store
 
-
-
 # PDF 및 임시 파일
 *.pdf
 
@@ -19,13 +17,26 @@ ENV/
 build/
 dist/
 
-
-
-
 # PyInstaller spec files
 *.spec
 
-# Patient data (CSV/JSON) - Exclude i18n.json from being ignored
+# 환자 데이터(CSV/JSON). *.json을 통째로 무시해 내보낸 프로젝트 파일과 EMR 덤프가
+# 실수로 커밋되지 않게 하고, 설정 파일만 아래에서 하나씩 다시 포함한다.
 *.csv
 *.json
 !i18n.json
+!package.json
+!package-lock.json
+!tsconfig*.json
+!frontend/tsconfig*.json
+!worker/tsconfig*.json
+!.vscode/*.json
+!worker/tests/fixtures.json
+!frontend/src/utils/__fixtures__/*.json
+!frontend/src/utils/__fixtures__/*.csv
+
+# v2 웹앱 (React + Cloudflare Workers)
+node_modules/
+frontend/dist/
+frontend/.vite/
+.wrangler/

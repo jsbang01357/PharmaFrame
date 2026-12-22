@@ -1,0 +1,2 @@
+﻿label,name,patient_id,profile,schedule,schedule_b,compare_mode,calibration_factors,lab_history
+홍길동 (12345),홍길동,12345,"{""name"": ""홍길동"", ""patient_id"": ""12345"", ""weight"": 70.0, ""height"": 172.0, ""age"": 46, ""ast"": 31.0, ""alt"": 28.0, ""egfr"": 88.0, ""body_fat"": 27.5}","[{""id"": ""ab12cd34"", ""drug_id"": ""levothyroxine"", ""name"": ""Levothyroxine"", ""type"": ""PO"", ""dose"": 100.0, ""interval"": 1.0}]",[],False,"{""Oral"": 1.0}",{}

@@ -10,8 +10,8 @@
 - [x] React SPA: 시작·시뮬레이션·처치/수술·안전성·리포트/데이터·FAQ
 - [x] 프로젝트 JSON / ICS / EMR CSV·JSON / 인쇄용 HTML 리포트 (레거시 형식 호환)
 - [x] 브라우저에서 동작 확인 + 레거시 엔진과 지표 대조
-- [ ] `pharmaframe.jisong.dev` 배포 및 custom domain 연결
-- [ ] main 병합
+- [x] `pharmaframe.jisong.dev` 배포 및 custom domain 연결 (2026-12-22)
+- [x] main 병합 (PR #1, squash)
 
 ## 이전 작업
 

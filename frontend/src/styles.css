@@ -8,3 +8,5 @@
   --accent-tint: #3f7fd6;
   --accent-tint-text: #cfe0fb;
 }
+
+h2.panel__title{margin:1em 0;font-size:1.17em}

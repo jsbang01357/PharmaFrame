@@ -72,7 +72,7 @@ export function SafetyPage() {
         return (
           <article className="panel panel--wide" key={drug.id}>
             <div className="panel__row">
-              <h3>💊 {drug.name}</h3>
+              <h2 className="panel__title">💊 {drug.name}</h2>
               <span className={RISK_CLASS[drug.risk_level]}>{drug.risk_level}</span>
             </div>
             <div className="metric-grid metric-grid--compact">
@@ -119,7 +119,7 @@ export function SafetyPage() {
       })}
 
       <article className="panel panel--wide">
-        <h3>🕑 {copy.safety.missedTitle}</h3>
+        <h2 className="panel__title">🕑 {copy.safety.missedTitle}</h2>
         <p className="muted">{copy.safety.missedHint}</p>
         <div className="form-grid">
           <label>
@@ -158,7 +158,7 @@ export function SafetyPage() {
       </article>
 
       <article className="alert-card alert-card--high">
-        <h3>⚠️ {copy.safety.emergencyTitle}</h3>
+        <h2 className="panel__title">⚠️ {copy.safety.emergencyTitle}</h2>
         <p>{copy.safety.emergencyIntro}</p>
         <ul className="plain-list">
           {copy.safety.emergency.map((item) => (

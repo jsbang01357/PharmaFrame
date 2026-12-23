@@ -143,7 +143,7 @@ export function ReportPage() {
 
       <div className="two-up">
         <article className="panel">
-          <h3>{copy.report.backupTitle}</h3>
+          <h2 className="panel__title">{copy.report.backupTitle}</h2>
           <p className="muted">{copy.report.backupHint}</p>
           <button type="button" className="button" onClick={exportProject}>
             {copy.report.exportJson}
@@ -151,10 +151,11 @@ export function ReportPage() {
         </article>
 
         <article className="panel">
-          <h3>{copy.report.importTitle}</h3>
+          <h2 className="panel__title">{copy.report.importTitle}</h2>
           <p className="muted">{copy.report.importHint}</p>
           <input
             type="file"
+            aria-label={copy.report.importTitle}
             accept="application/json,.json"
             onChange={(event) => {
               const file = event.target.files?.[0];
@@ -167,7 +168,7 @@ export function ReportPage() {
         </article>
 
         <article className="panel">
-          <h3>{copy.report.icsTitle}</h3>
+          <h2 className="panel__title">{copy.report.icsTitle}</h2>
           <p className="muted">{copy.report.icsHint}</p>
           <label>
             {copy.report.icsDays}
@@ -190,7 +191,7 @@ export function ReportPage() {
         </article>
 
         <article className="panel">
-          <h3>{copy.report.reportTitle}</h3>
+          <h2 className="panel__title">{copy.report.reportTitle}</h2>
           <p className="muted">{copy.report.reportHint}</p>
           <button type="button" className="button" onClick={exportReport}>
             {copy.report.exportReport}
@@ -199,7 +200,7 @@ export function ReportPage() {
       </div>
 
       <article className="panel panel--wide">
-        <h3>🏥 {copy.report.emrTitle}</h3>
+        <h2 className="panel__title">🏥 {copy.report.emrTitle}</h2>
         <p className="callout">🔒 {copy.report.emrHint}</p>
 
         <div className="button-row">

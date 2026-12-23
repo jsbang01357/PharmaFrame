@@ -13,7 +13,7 @@ export function FaqPage() {
       ))}
 
       <article className="panel panel--wide">
-        <h3>🛡️ {copy.faq.disclaimerTitle}</h3>
+        <h2 className="panel__title">🛡️ {copy.faq.disclaimerTitle}</h2>
         <ol className="notice-list">
           {copy.faq.disclaimer.map((item) => (
             <li key={item}>{item}</li>

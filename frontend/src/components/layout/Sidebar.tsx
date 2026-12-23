@@ -105,7 +105,7 @@ export function Sidebar() {
       <div className="variable-panel">
         <div className="variable-group">
           <p className="variable-group__title">{copy.sidebar.module}</p>
-          <select value={store.module} onChange={(event) => store.setModule(event.target.value)}>
+          <select aria-label={copy.sidebar.module} value={store.module} onChange={(event) => store.setModule(event.target.value)}>
             {modules.map((module) => (
               <option key={module.id} value={module.id}>
                 {lang === "KO" ? module.label.ko : module.label.en} ({module.drug_count})
